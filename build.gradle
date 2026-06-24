@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.library' version '8.13.0'
+}
+
+group = 'com.mycloudmusic'
+version = '1.0.0'
+
+android {
+    namespace 'com.mycloudmusic.commonutils'
+    compileSdk 36
+
+    defaultConfig {
+        minSdk 23
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}
