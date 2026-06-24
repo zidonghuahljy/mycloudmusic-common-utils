@@ -148,4 +148,21 @@ public class StringUtil {
         }
         return "C";
     }
+
+    /**
+     * 给播放时长打个标签，用于多仓库增量覆盖率验证：只在主工程调用一个分支，
+     * 故意不覆盖另外两个分支，验证组件自己的增量覆盖率能正确反映"只测了部分分支"。
+     *
+     * @param seconds 总秒数
+     * @return "short" / "medium" / "long"
+     */
+    public static String durationLabel(int seconds) {
+        if (seconds < 60) {
+            return "short";
+        }
+        if (seconds < 300) {
+            return "medium";
+        }
+        return "long";
+    }
 }
